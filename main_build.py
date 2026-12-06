@@ -281,7 +281,7 @@ class TimetableApp():
         self.table = {}
         total_classes = len(classes)
         no_courses = len(self.subjects)
-        slots = 6
+        slots = len(timings)
         total_days = 1
         daily_repetition = 3
         messagebox.showinfo("Alert", f"Click OK to start auto-generation.\nPlease wait for a few seconds after.")
